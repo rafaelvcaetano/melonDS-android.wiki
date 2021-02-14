@@ -45,3 +45,39 @@ This option is only available in 64 bit devices.
 ### Filtering
 The filtering that should be applied to the emulator's outputted image. The available options are:
 * **None**: no filtering is applied. The output image is simply scaled and displayed in the screen. Given the low resolution of the DS screens, the image will appear pixelated
+
+### Threaded rendering
+Whether 3D rendering should be performed on a separate thread or not. Enabling this option generally increases performance on 3D heavy games but may cause small graphical glitches.
+
+## Audio
+
+### Microphone source
+The source of the DS microphone source. The available options are:
+* **None**: disables microphone input
+* **Blow**: simulates a constant blowing noise
+* **Device microphone**: uses the device microphone to capture sound and directs that sound to the DS. This option requires the Audio Recording permission to be given. If the permission is granted and then revoked, the emulator will default to the **Blow** option.
+
+## Save Files
+
+### Save next to ROM file
+Whether to put save files in the same directory as the ROM file or in a different one. If disabled, the directory must be specified through the "Save file directory" option. If this option is disabled and no save file directory is specified, the emulator will still put saves in the same directory as the ROM.
+
+### Save file directory
+The directory in which to put and search save files. This option is only available if "Save next to ROM file" is disabled. If this option is modified, the emulator will not move saves from the previous directory to the new one.
+
+### Save state location
+The location in which to put save state files. The available options are:
+* **Save file directory**: put save state files in the same directory as the standard save files
+* **ROM directory**: put save state files in the same directory as the ROM
+* **Internal directory**: put save state files in the app's internal directory. This avoid cluttering the ROM or save directories with save state files but makes them more difficult to access in case you want to back them up
+
+## Input
+
+### Key mapping
+Allows you to map controller keys to emulator inputs.
+
+### Show soft input
+Whether to show software input or hide it completely. If, for example, you use a controller, you can disable this option to avoid clutter in the screen.
+
+### Soft input opacity
+The opacity of the software input. The values range from totally transparent to totally opaque.
