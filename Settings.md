@@ -1,4 +1,4 @@
-I this page you can find what each emulator setting does and how to use it.
+In this page you can find what each emulator setting does and how to use it.
 
 ## General
 
