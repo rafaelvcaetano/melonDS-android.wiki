@@ -47,6 +47,7 @@ This option is only available in 64 bit devices.
 ### Filtering
 The filtering that should be applied to the emulator's outputted image. The available options are:
 * **None**: no filtering is applied. The output image is simply scaled and displayed in the screen. Given the low resolution of the DS screens, the image will appear pixelated
+* **Linear**: applies bilinear filtering to the output image. This leaves a smoothed out image that is not as pixelated
 
 ### Threaded rendering
 Whether 3D rendering should be performed on a separate thread or not. Enabling this option generally increases performance on 3D heavy games but may cause small graphical glitches.
