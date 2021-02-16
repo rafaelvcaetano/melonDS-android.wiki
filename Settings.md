@@ -15,6 +15,8 @@ The filter to be applied to ROM icons when displayed in the ROM listing screen a
 * **None (Pixelated)**: applies no filtering to the ROM icons. This leaves the icons unmodified and given the low resolution of those icons, they will have a pixelated appearance
 * **Linear (Smooth)**: applies bilinear filtering to the ROM icons. This leaves a smoothed out icon that is not as pixelated
 
+## System
+
 ### Default system
 The default system that should be used to run ROMs. It can be either **DS** or **DSi (Experimental)**. To use the selected system, the matching BIOS directory must also be set. Be aware that to run games in DSi mode, the DS BIOS directory must also be configured since the DS BIOS files are used to run DS ROMs. Also be aware that homebrews cannot be run in DSi mode.
 
