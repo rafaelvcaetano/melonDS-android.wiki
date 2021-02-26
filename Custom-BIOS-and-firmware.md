@@ -1,4 +1,9 @@
-Here you can see what each option in the "Custom BIOS and firmware" settings section does.
+If you want, you can provide your own BIOS and firmware files that were dumped from a real system. Using a custom BIOS and firmware allows you to boot the system's firmware and navigate in it, just like in a real console.
+
+**Notes:**  
+*  Using a custom BIOS and firmware is required if you want to launch the emulator in DSi mode
+
+## Custom BIOS and firmware settings
 
 ### Default system
 The default system that should be used to run ROMs. It can be either **DS** or **DSi (Experimental)**. To use the selected system, the matching BIOS directory must also be set. Be aware that to run games in DSi mode, the DS BIOS directory must also be configured since the DS BIOS files are used to run DS ROMs. Also be aware that homebrews cannot be run in DSi mode.
