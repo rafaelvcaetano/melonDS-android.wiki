@@ -1,0 +1,1 @@
+melonDS for Android does not collect or share any user information.
