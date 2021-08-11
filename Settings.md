@@ -15,8 +15,11 @@ The filter to be applied to ROM icons when displayed in the ROM listing screen a
 * **None (Pixelated)**: applies no filtering to the ROM icons. This leaves the icons unmodified and given the low resolution of those icons, they will have a pixelated appearance
 * **Linear (Smooth)**: applies bilinear filtering to the ROM icons. This leaves a smoothed out icon that is not as pixelated
 
+### Max. ROM cache size
+Allows you to configure the maximum amount of storage that extracted ROMs can occupy. If you try to load a compressed ROM but there's not enough space to fit in the cache, the least unused extracted ROMs will be deleted until there is enough space to extract the new one. If the ROM you are trying to load is larger than the max. cache size, then all other extracted ROMs will be deleted and you will still be able to play that ROM, but the cache will be larger than the maximum specified size.
+
 ### Clear extracted ROM cache
-Allows you to delete files extracted from zipped ROMs. Extracted ROMs allow the game to load faster but if you have a lot of different zipped ROMs, it can take a lot of storage. In this option, you can see the space occupied by those extracted files and if you click it, all extracted files will be deleted.
+Allows you to delete files extracted from compressed ROMs. Extracted ROMs allow the game to load faster but if you have a lot of different compressed ROMs, it can take a lot of storage. In this option, you can see the space occupied by those extracted files and if you click it, all extracted files will be deleted.
 
 ## System
 
@@ -32,13 +35,14 @@ This option is only available in 64 bit devices.
 
 ## Video
 
-### Filtering
-The filtering that should be applied to the emulator's outputted image. The available options are:
-* **None**: no filtering is applied. The output image is simply scaled and displayed in the screen. Given the low resolution of the DS screens, the image will appear pixelated
-* **Linear**: applies bilinear filtering to the output image. This leaves a smoothed out image that is not as pixelated
+### Filter
+The filter that should be applied to the emulator's outputted image. Most filters attempt to smooth the image, while others apply special visual effects.
 
 ### Threaded rendering
 Whether 3D rendering should be performed on a separate thread or not. Enabling this option generally increases performance on 3D heavy games but may cause small graphical glitches.
+
+### FPS counter position
+Allows you to configure the visibility and in-screen position of the emulator's FPS counter.
 
 ## Audio
 
@@ -78,6 +82,9 @@ Whether to show software input or hide it completely. If, for example, you use a
 
 ### Vibrate on touch
 Whether the device should vibrate to provide feedback whenever you click on a software input button.
+
+### Vibration strength
+Allows you to adjust the strength of the vibration when clicking on software a input button.
 
 ### Soft input opacity
 The opacity of the software input. The values range from totally transparent to totally opaque.
