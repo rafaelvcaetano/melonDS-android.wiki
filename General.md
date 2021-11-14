@@ -1,5 +1,3 @@
-# General
-
 ## Theme
 Allows you to change the theme of the app (light or dark). For devices running at least Android 9, an additional option called "System default" is available, which allows the app to follow the device's preferred theme.
 
