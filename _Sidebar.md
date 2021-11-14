@@ -8,3 +8,4 @@
     * [Custom BIOS and firmware](https://github.com/rafaelvcaetano/melonDS-android/wiki/Custom-BIOS-and-firmware)
   * [Video](https://github.com/rafaelvcaetano/melonDS-android/wiki/Video)
   * [Audio](https://github.com/rafaelvcaetano/melonDS-android/wiki/Audio)
+  * [Input](https://github.com/rafaelvcaetano/melonDS-android/wiki/Input)
