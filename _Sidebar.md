@@ -4,4 +4,4 @@
   * [General](https://github.com/rafaelvcaetano/melonDS-android/wiki/General)
   * [ROMs](https://github.com/rafaelvcaetano/melonDS-android/wiki/ROMs)
   * [System](https://github.com/rafaelvcaetano/melonDS-android/wiki/System)
-  *  [Custom BIOS and firmware](https://github.com/rafaelvcaetano/melonDS-android/wiki/Custom-BIOS-and-firmware)
+    *  [Custom BIOS and firmware](https://github.com/rafaelvcaetano/melonDS-android/wiki/Custom-BIOS-and-firmware)
