@@ -9,3 +9,4 @@
   * [Video](https://github.com/rafaelvcaetano/melonDS-android/wiki/Video)
   * [Audio](https://github.com/rafaelvcaetano/melonDS-android/wiki/Audio)
   * [Input](https://github.com/rafaelvcaetano/melonDS-android/wiki/Input)
+  * [Cheats](https://github.com/rafaelvcaetano/melonDS-android/wiki/Cheats)
