@@ -4,19 +4,8 @@ In this page you can find what each emulator setting does and how to use it.
 * ## [ROMs](https://github.com/rafaelvcaetano/melonDS-android/wiki/ROMs)
 * ## [Save Files](https://github.com/rafaelvcaetano/melonDS-android/wiki/Save-Files)
 * ## [System](https://github.com/rafaelvcaetano/melonDS-android/wiki/System)
-
-## Video
-
-## Audio
-
-### Enable sound
-Whether sound output should be enabled or not.
-
-### Microphone source
-The source of the DS microphone source. The available options are:
-* **None**: disables microphone input
-* **Blow**: simulates a constant blowing noise
-* **Device microphone**: uses the device microphone to capture sound and directs that sound to the DS. This option requires the Audio Recording permission to be given. If the permission is granted and then revoked, the emulator will default to the **Blow** option.
+* ## [Video](https://github.com/rafaelvcaetano/melonDS-android/wiki/Video)
+* ## Audio
 
 ## Input
 
