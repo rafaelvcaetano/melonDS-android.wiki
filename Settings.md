@@ -2,19 +2,10 @@ In this page you can find what each emulator setting does and how to use it.
 
 * ## [General](https://github.com/rafaelvcaetano/melonDS-android/wiki/General)
 * ## [ROMs](https://github.com/rafaelvcaetano/melonDS-android/wiki/ROMs)
-* ## Save Files
+* ## [Save Files](https://github.com/rafaelvcaetano/melonDS-android/wiki/Save-Files)
 * ## [System](https://github.com/rafaelvcaetano/melonDS-android/wiki/System)
 
 ## Video
-
-### Filter
-The filter that should be applied to the emulator's outputted image. Most filters attempt to smooth the image, while others apply special visual effects.
-
-### Threaded rendering
-Whether 3D rendering should be performed on a separate thread or not. Enabling this option generally increases performance on 3D heavy games but may cause small graphical glitches.
-
-### FPS counter position
-Allows you to configure the visibility and in-screen position of the emulator's FPS counter.
 
 ## Audio
 
