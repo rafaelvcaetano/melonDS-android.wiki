@@ -13,6 +13,7 @@ The directory in which the DS BIOS files are found. The selected folder must con
 * bios7.bin
 * bios9.bin
 * firmware.bin
+
 If the directory is not set or the none of these files are found, a red error indicator will be displayed next to the setting. If the directory is set and an orange warning indicator is displayed, this means that some required files were not found. You can click on the warning icon to see which files are missing. If no icon is displayed next to the setting, this means that all required files were found in the selected directory.
 
 ### DSi BIOS directory
@@ -21,6 +22,7 @@ The directory in which the DSi BIOS files are found. The selected folder must co
 * bios9.bin
 * firmware.bin
 * nand.bin
+
 If the directory is not set or the none of these files are found, a red error indicator will be displayed next to the setting. If the directory is set and an orange warning indicator is displayed, this means that some required files were not found. You can click on the warning icon to see which files are missing. If no icon is displayed next to the setting, this means that all required files were found in the selected directory.
 
 ### Show boot screen
