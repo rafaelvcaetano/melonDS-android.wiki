@@ -1,8 +1,8 @@
 melonDS for Android supports Wi-Fi connectivity. The official Nintendo WFC service has been shutdown since 2014, but there are alternative services that can be used with melonDS. One such service is [Kearu WFC](https://kaeru.world/projects/wfc), which is the recommended one.
 
 Here you can find information on how to setup your melonDS installation to access this service:
-* [With a custom BIOS and firmware](#setup-with-a-custom-BIOS-and-firmware)
 * [With the built-in BIOS and firmware](#setup-with-built-in-bios-and-firmware)
+* [With a custom BIOS and firmware](#setup-with-a-custom-bios-and-firmware)
 
 # Setup with built-in BIOS and firmware
 
