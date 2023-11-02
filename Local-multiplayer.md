@@ -7,4 +7,4 @@ To use the local multiplayer feature, you simply need 2 (or more) devices connec
 Unfortunately, there is not much that can be done right now. The DS has very strict timings when it comes to local multiplayer connectivity and using wireless communications will surely cause problems. One possibility would be to try to run 2 melonDS instances on the same device, which should, in theory, provide almost instantaneous communication. However, this is a monumental task and completely out of scope for now. But I won't completely rule out this possibility.
 
 ## What about online multiplayer?
-That is still not implemented.
+Check out the [Wi-Fi Connectivity](https://github.com/rafaelvcaetano/melonDS-android/wiki/Wi%E2%80%90Fi-Connectivity) page.
