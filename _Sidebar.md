@@ -1,4 +1,5 @@
 [Home](https://github.com/rafaelvcaetano/melonDS-android/wiki)
+* [Wi-Fi Connectivity](https://github.com/rafaelvcaetano/melonDS-android/wiki/Wi%E2%80%90Fi-Connectivity)
 * [Local multiplayer](https://github.com/rafaelvcaetano/melonDS-android/wiki/Local-multiplayer)
 * [Settings](https://github.com/rafaelvcaetano/melonDS-android/wiki/Settings)
   * [General](https://github.com/rafaelvcaetano/melonDS-android/wiki/General)
